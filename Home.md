@@ -1,1 +1,5 @@
-Welcome to the pytorch_bits wiki!
+# Contents
+
+## Experiments
+
+[Using tanh instead of sigmoid in RNNs](Experiments/Tanh-instead-of-sigmoid.md)
